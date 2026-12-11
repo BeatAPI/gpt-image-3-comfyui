@@ -15,8 +15,8 @@
 Run **BeatAPI's GPT Image 3 (Aurora) / GPT Image 3 pipeline** (`gpt-image-2.6-flare-beta`) inside ComfyUI with **zero local GPU VRAM** and **zero third-party HTTP dependencies** (built on Python's stdlib `urllib.request`). Local ComfyUI `IMAGE` tensors are encoded to PNG and uploaded automatically via BeatAPI `POST /v1/files`.
 
 - **Model Page & Docs:** [beatapi.io/gpt-image-2-6-api](https://beatapi.io/gpt-image-2-6-api)
-- **66+ Verified Prompt Gallery (EN/ZH/JA):** [beatapi.io/gpt-image-2-6-prompts](https://beatapi.io/gpt-image-2-6-prompts)
-- **Official Launch & SDK 3.8.0 Guide:** [GPT Image 3 (Aurora) Leaks & Release Watch — BeatAPI Analysis](https://beatapi.io/blog/gpt-image-3-aurora-leaks)
+- **Verified Prompt Gallery:** [beatapi.io/gpt-image-2-6-prompts](https://beatapi.io/gpt-image-2-6-prompts)
+- **In-Depth Guide & Benchmarks:** [GPT Image 3 (Aurora) Leaks & Release Watch — BeatAPI Analysis](https://beatapi.io/blog/gpt-image-3-aurora-leaks)
 - **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models)
 - **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys)
 
@@ -43,7 +43,7 @@ Category: **`BeatAPI/GPT Image 3`**
 | `prompt` | Required | `STRING` | Text-to-image or editing instruction (up to 5,000 chars). |
 | `model` | Required | `ENUM` | Selectable live models: `gpt-image-2.6-flare-beta`, `gpt-image-2.6-sunburst-beta`, `gpt-image-2.6-flare`, `gpt-image-2.6-sunburst`, `gpt-image-2.5-flare`. |
 | `resolution` | Required | `ENUM` | Native output size: `1K`, `2K`, `4K`. |
-| `aspect_ratio` | Required | `ENUM` | 11 aspect ratios including `1:1`, `16:9`, `9:16`, `21:9`, `auto`. |
+| `aspect_ratio` | Required | `ENUM` | 16 aspect ratios (`auto`, `1:1`, `3:2`, `2:3`, `4:3`, `3:4`...). |
 | `output_format` | Required | `ENUM` | `png` or `gif`. |
 | `reference_image_1` / `reference_image_2` | Optional | `IMAGE` | ComfyUI `IMAGE` tensors uploaded automatically to `POST /v1/files`. |
 | `custom_model_override` | Optional | `STRING` | Runtime model override for Day-0 switching without reinstalling nodes. |

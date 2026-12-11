@@ -1,0 +1,14 @@
+[project]
+name = "gpt-image-3-comfyui"
+description = "GPT Image 3 (Aurora) watchlist integration running today on BeatAPI live GPT Image 2.6 Flare & Sunburst Beta (1K $0.013, 4K $0.03, 16 refs & animated GIF)."
+version = "1.1.0"
+license = { file = "LICENSE" }
+dependencies = ["Pillow>=10.0.0"]
+
+[project.urls]
+Repository = "https://github.com/BeatAPI/gpt-image-3-comfyui"
+Homepage = "https://beatapi.io/gpt-image-2-6-api"
+
+[tool.comfy]
+PublisherId = "beatapi"
+DisplayName = "BeatAPI GPT Image 3 Nodes"
